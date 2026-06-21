@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Quiz Box -->
+    <div class="quiz-container" id="quiz-box">
+        <div class="quiz-header">
+            <span class="question-number" id="q-count">Question 1 of 10</span>
+            <div class="timer">Time Left: <span id="time-left">15</span>s</div>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress" id="progress-line"></div>
+        </div>
+
+        <div class="question" id="question-text">
+            Loading Question...
+        </div>
+
+        <div class="options-container" id="options-box">
+            <!-- Options will be injected here via JavaScript -->
+        </div>
+
+        <div class="quiz-footer">
+            <button id="next-btn" class="btn hidden">Next Question</button>
+        </div>
+    </div>
+
+    <!-- Result Box -->
+    <div class="result-container hidden" id="result-box">
+        <h2>Quiz Completed!</h2>
+        <div class="score-text" id="score-details">You scored 0 out of 10</div>
+        <div class="percentage" id="percentage-text">0%</div>
+        <button id="restart-btn" class="btn" onclick="location.reload()">Restart Quiz</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
